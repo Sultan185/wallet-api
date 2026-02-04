@@ -1,0 +1,13 @@
+{
+    "namespace": "Modules",
+    "stubs": {
+        "enabled": true,
+        "path": "stubs"
+    },
+    "paths": {
+        "modules": "Modules"
+    },
+    "composer": {
+        "write": true
+    }
+}

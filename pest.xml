@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="Pest Tests">
+    <testsuite name="Feature" tests="0">
+        <file>tests/Feature</file>
+    </testsuite>
+    <testsuite name="Unit" tests="0">
+        <file>tests/Unit</file>
+    </testsuite>
+    <testsuite name="Architecture" tests="0">
+        <file>tests/Architecture</file>
+    </testsuite>
+</testsuites>

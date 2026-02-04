@@ -1,0 +1,10 @@
+{
+    "name": "Wallet",
+    "alias": "wallet",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": ["Modules\\Wallet\\Providers\\WalletServiceProvider"],
+    "files": [],
+    "enabled": true
+}
