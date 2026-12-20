@@ -111,3 +111,7 @@ A ready-to-import Postman collection is included:
 
 - Module service providers are declared in each module’s `module.json`.
 - Module autoloading is configured via composer-merge-plugin in root `composer.json`.
+
+---
+
+Built by [Mohamed Ashraf Sultan](https://sultan185.github.io/pro)
